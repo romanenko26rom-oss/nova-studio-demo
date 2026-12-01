@@ -1,0 +1,700 @@
+.signIn {
+  min-height: 100svh;
+  padding: clamp(1rem, 5vw, 2.5rem);
+  background:
+    radial-gradient(
+      ellipse at 50% 25%,
+      color-mix(in srgb, var(--accent) 12%, transparent),
+      transparent 65%
+    ),
+    var(--bg);
+}
+.signInHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 77rem;
+  margin-inline: auto;
+}
+.signInCard {
+  display: grid;
+  gap: 1rem;
+  max-width: 30rem;
+  margin: clamp(1.75rem, 6vh, 4.5rem) auto 1rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.signInIcon {
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 8px;
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 12%, var(--surface));
+}
+.signInCard h1 {
+  font-size: clamp(2.15rem, 6vw, 3rem);
+}
+.signInForm,
+.signInField {
+  display: grid;
+  gap: 0.55rem;
+  min-width: 0;
+}
+.signInForm {
+  gap: 0.95rem;
+}
+.signInField label {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.passwordField {
+  display: flex;
+  gap: 0.45rem;
+  min-width: 0;
+}
+.passwordField input {
+  min-width: 0;
+}
+.credentials {
+  display: grid;
+  gap: 0.65rem;
+  padding: 0.8rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--bg);
+}
+.credentials dl {
+  display: grid;
+  gap: 0.2rem;
+}
+.credentials dl > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15rem 1rem;
+  justify-content: space-between;
+}
+.credentials dt {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.credentials dd {
+  margin: 0;
+  font-size: 0.85rem;
+  overflow-wrap: anywhere;
+}
+.sessionCheck {
+  display: grid;
+  place-items: center;
+  min-height: 100svh;
+  padding: 1rem;
+}
+
+.workspace {
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: grid;
+  grid-template-columns: 3.75rem minmax(0, 1fr);
+  grid-template-rows: auto 1fr;
+  background: var(--surface);
+}
+.workspaceHeader {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem 1rem;
+  flex-wrap: wrap;
+  min-height: 4.15rem;
+  border-bottom: 1px solid var(--line);
+  padding: 0.65rem clamp(0.8rem, 3vw, 1.5rem);
+}
+.workspaceActions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-inline-start: auto;
+}
+.sampleLabel,
+.signOut {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.78rem;
+}
+.sampleLabel {
+  color: var(--muted);
+}
+.sampleLabel i,
+.status i {
+  width: 0.43rem;
+  height: 0.43rem;
+  border-radius: 50%;
+  background: currentColor;
+  flex: none;
+}
+.sampleLabel i {
+  color: var(--accent);
+}
+.signOut {
+  min-height: 42px;
+  padding: 0.3rem 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  white-space: nowrap;
+}
+.signOut:hover {
+  border-color: var(--accent);
+}
+.rail {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.85rem 0.4rem;
+  border-right: 1px solid var(--line);
+}
+.rail nav {
+  display: grid;
+  gap: 0.2rem;
+  width: 100%;
+}
+.rail a {
+  display: grid;
+  place-items: center;
+  gap: 0.15rem;
+  min-height: 48px;
+  padding: 0.25rem 0.1rem;
+  border-radius: 6px;
+  color: var(--muted);
+  font-size: 0.59rem;
+  line-height: 1.15;
+}
+.rail a:hover {
+  background: var(--card);
+  color: var(--accent);
+}
+.portfolioExit {
+  width: 100%;
+  margin-top: auto;
+}
+.workspaceMain {
+  display: grid;
+  align-content: start;
+  gap: 1rem;
+  min-width: 0;
+  padding: clamp(0.75rem, 3vw, 2rem);
+}
+.welcome {
+  display: grid;
+  gap: 0.35rem;
+  padding-bottom: 0.35rem;
+}
+.welcome h1 {
+  font-size: clamp(2.35rem, 5.25vw, 4.3rem);
+}
+.welcome > p:last-child {
+  font-size: 0.94rem;
+}
+.overviewGrid,
+.detailGrid,
+.detailStack {
+  display: grid;
+  align-items: stretch;
+  gap: 0.85rem;
+  min-width: 0;
+}
+.overviewGrid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.detailGrid {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+}
+.detailStack {
+  align-content: start;
+}
+.panel,
+.metric {
+  min-width: 0;
+  padding: clamp(0.7rem, 2vw, 1.15rem);
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.panel h2,
+.metric h2 {
+  font-size: 1.08rem;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+}
+.panelHeading,
+.activityHeader,
+.metric > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 0.5rem;
+}
+.panelHeading > svg,
+.metric svg {
+  color: var(--accent);
+  flex: none;
+}
+.panelHeading p,
+.activityHeader p {
+  margin-top: 0.2rem;
+  font-size: 0.8rem;
+}
+.panelHeading > a {
+  white-space: nowrap;
+  font-size: 0.75rem;
+}
+.pipelineNumber {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.85rem 0;
+  font: 600 clamp(2.6rem, 5vw, 3.8rem) / 1 var(--heading);
+  color: var(--text);
+  letter-spacing: -0.055em;
+}
+.pipelineNumber > span:last-child {
+  color: var(--muted);
+  font: 500 0.85rem var(--body);
+  letter-spacing: 0;
+}
+.pipelineTrack {
+  display: flex;
+  gap: 0.25rem;
+  height: 0.45rem;
+  margin-bottom: 0.7rem;
+}
+.pipelineTrack span {
+  border-radius: 3px;
+}
+.pipelineTrack span:nth-child(2) {
+  opacity: 0.48;
+}
+.lanes {
+  display: grid;
+  gap: 0.35rem;
+}
+.lanes > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.4rem;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 0.2rem;
+  font-size: 0.84rem;
+}
+.lanes dt,
+.capacityCopy span {
+  color: var(--muted);
+}
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.55rem;
+}
+.metric h2 {
+  font-size: 0.84rem;
+}
+.metric strong {
+  display: block;
+  margin-top: 0.55rem;
+  color: var(--text);
+  font: 650 clamp(1.45rem, 3vw, 2.1rem) var(--heading);
+}
+.metric p {
+  font-size: 0.74rem;
+}
+.metric:first-child {
+  background: color-mix(in srgb, var(--accent) 12%, var(--bg));
+}
+.chartLegend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  margin: 0.65rem 0 0.45rem;
+  --chart-development: #34bfa9;
+}
+.chartLegend button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 34px;
+  padding: 0.2rem 0.5rem;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  color: var(--muted);
+  font-size: 0.73rem;
+}
+.chartLegend button[aria-pressed="true"] {
+  color: var(--text);
+}
+.chartLegend button[aria-pressed="false"] {
+  text-decoration: line-through;
+}
+.chartLegend button:disabled {
+  opacity: 1;
+}
+.chartLegend span {
+  width: 0.56rem;
+  height: 0.56rem;
+  border-radius: 2px;
+}
+.chartCanvas {
+  width: 100%;
+  position: relative;
+  height: clamp(9rem, 13vw, 13rem);
+}
+.chartData {
+  margin-top: 0.5rem;
+  color: var(--muted);
+  font-size: 0.77rem;
+}
+.chartData summary {
+  width: fit-content;
+  min-height: 32px;
+}
+.chartData dl {
+  display: grid;
+  gap: 0.25rem;
+}
+.chartData dl > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.1rem 0.75rem;
+}
+.chartData dt {
+  min-width: 2rem;
+  color: var(--text);
+}
+.chartData dd {
+  margin: 0;
+}
+.progress {
+  width: 100%;
+  height: 0.53rem;
+  margin-top: 0.8rem;
+  appearance: none;
+  overflow: hidden;
+  border: 0;
+  border-radius: 999px;
+  background: var(--line);
+}
+.progress::-webkit-progress-bar {
+  background: var(--line);
+}
+.progress::-webkit-progress-value {
+  background: var(--accent);
+  border-radius: 999px;
+}
+.progress::-moz-progress-bar {
+  background: var(--accent);
+  border-radius: 999px;
+}
+.capacityCopy {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.15rem 0.5rem;
+  font-size: 0.76rem;
+}
+.capacityCopy strong {
+  color: var(--text);
+}
+.featuredCards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem;
+  margin-top: 0.8rem;
+}
+.featuredCard {
+  min-width: 0;
+  min-height: 5.75rem;
+  display: grid;
+  align-content: end;
+  padding: 0.55rem;
+  border-radius: 6px;
+  border: 1px solid var(--line);
+  background: #09090b center / cover no-repeat;
+  color: #fafafa;
+}
+.featuredCard:hover {
+  border-color: var(--accent);
+}
+.featuredCard span {
+  font-size: 0.69rem;
+}
+.featuredCard strong {
+  font: 650 1.05rem var(--heading);
+}
+.activityHeader {
+  flex-wrap: wrap;
+  margin-bottom: 0.75rem;
+}
+.activityControls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  min-width: 0;
+}
+.activityControls label {
+  min-width: 0;
+}
+.search {
+  position: relative;
+}
+.search > svg {
+  position: absolute;
+  inset: 0.67rem auto auto 0.6rem;
+  color: var(--muted);
+}
+.activityControls input[type="search"],
+.activityControls select {
+  min-height: 38px;
+  min-width: 0;
+  padding: 0.35rem 0.55rem;
+  font-size: 0.8rem;
+}
+.activityControls input[type="search"] {
+  padding-inline-start: 1.95rem;
+}
+.tableScroll {
+  overflow: auto;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+}
+.tableScroll table {
+  border-collapse: collapse;
+  width: 100%;
+  text-align: left;
+}
+.tableScroll :is(td, th) {
+  padding: 0.6rem 0.65rem;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.8rem;
+}
+.tableScroll th {
+  background: var(--surface);
+  color: var(--muted);
+  font-weight: 600;
+}
+.tableScroll td:first-child,
+.tableScroll td:last-child {
+  white-space: nowrap;
+  color: var(--muted);
+}
+.tableScroll tr:last-child td {
+  border-bottom: 0;
+}
+.status {
+  display: inline-flex;
+  gap: 0.3rem;
+  align-items: center;
+  white-space: nowrap;
+  font-size: 0.75rem;
+  color: var(--accent);
+}
+.status[data-status="Completed"] {
+  color: light-dark(#087f69, #5cdcc5);
+}
+.status[data-status="In progress"] {
+  color: light-dark(#835700, #f8c46a);
+}
+.empty {
+  padding: 0.7rem;
+  font-size: 0.82rem;
+}
+@media (max-width: 1100px) {
+  .overviewGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .overviewGrid > :last-child {
+    grid-column: 1 / -1;
+  }
+  .detailGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .detailStack {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 640px) {
+  .workspace {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto 1fr;
+  }
+  .rail {
+    flex-direction: row;
+    align-items: stretch;
+    gap: 0.2rem;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+    padding: 0.3rem 0.5rem;
+  }
+  .rail nav {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0;
+  }
+  .rail a {
+    font-size: 0.65rem;
+  }
+  .portfolioExit {
+    width: auto;
+    padding-inline: 0.25rem !important;
+  }
+  .overviewGrid,
+  .detailStack {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 350px) {
+  .workspaceHeader {
+    column-gap: 0.45rem;
+  }
+  .workspaceActions {
+    margin-inline-start: 0;
+  }
+  .activityControls {
+    display: grid;
+    width: 100%;
+  }
+  .signInCard {
+    padding: 0.85rem;
+  }
+}
+
+.loading {
+  display: grid;
+  place-items: center;
+  min-height: 100svh;
+  padding: 1rem;
+  background: var(--bg);
+}
+.loadingStatus {
+  display: grid;
+  justify-items: center;
+  gap: 1.15rem;
+  text-align: center;
+  color: var(--text);
+  font: 600 clamp(1.05rem, 5vw, 1.4rem) var(--heading);
+}
+.loadingMark {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 4rem;
+  height: 4rem;
+}
+.loadingMark::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 2px solid var(--line);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: dashboardSpin 0.75s linear infinite;
+}
+@keyframes dashboardSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.workspace [data-dashboard-entry] {
+  animation: dashboardEnter 0.52s cubic-bezier(0.2, 0.7, 0.25, 1) backwards;
+  animation-delay: calc(var(--entry-delay, 0) * 55ms);
+}
+.workspace [data-dashboard-entry="1"] {
+  --entry-delay: 1;
+}
+.workspace [data-dashboard-entry="2"] {
+  --entry-delay: 2;
+}
+.workspace [data-dashboard-entry="3"] {
+  --entry-delay: 3;
+}
+.workspace [data-dashboard-entry="4"] {
+  --entry-delay: 4;
+}
+.workspace [data-dashboard-entry="5"] {
+  --entry-delay: 5;
+}
+.workspace [data-dashboard-entry="6"] {
+  --entry-delay: 6;
+}
+.workspace[data-dashboard-entry] {
+  animation: dashboardFade 0.3s ease-out both;
+}
+@keyframes dashboardEnter {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes dashboardFade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.activityList {
+  display: none;
+}
+@media (max-width: 640px) {
+  .chartCanvas {
+    height: clamp(10rem, 45vw, 14rem);
+  }
+  .chartLegend button {
+    min-height: 44px;
+  }
+  .tableScroll {
+    display: none;
+  }
+  .activityList {
+    display: grid;
+    gap: 0.5rem;
+  }
+  .activityList li {
+    min-width: 0;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    padding: 0.6rem;
+    border-radius: 5px;
+  }
+  .activityList li > div {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.15rem 0.5rem;
+  }
+  .activityList strong {
+    min-width: 0;
+    font-size: 0.89rem;
+    overflow-wrap: anywhere;
+  }
+  .activityList p {
+    font-size: 0.75rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .loadingMark::before,
+  .workspace[data-dashboard-entry],
+  .workspace [data-dashboard-entry] {
+    animation: none;
+  }
+}

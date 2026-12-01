@@ -1,0 +1,512 @@
+{
+  "projects": [
+    {
+      "title": "Finora",
+      "slug": "finora",
+      "short_description": "A clearer view of your money.",
+      "category": "Fintech / UI/UX Design",
+      "technologies": ["Figma", "React", "TypeScript"],
+      "color_palette": ["#08121D", "#143143", "#38D9A0"],
+      "typography": "Inter / JetBrains Mono",
+      "content": {
+        "overview": "A financial dashboard concept that places available cash and near-term obligations in a single view.",
+        "challenge": "Financial dashboards often give balances, spending and projected cash equal weight, making the next action hard to identify.",
+        "solution": "A balance-first workspace uses progressively disclosed transaction detail and a clear distinction between actual and projected funds.",
+        "features": [
+          "Account overview",
+          "Cash-flow breakdown",
+          "Transaction drill-down"
+        ],
+        "tags": ["UI/UX Design", "SaaS"],
+        "strategy": "Use cash availability as the primary navigation cue. The balance chart answers when a change happened, and the list below explains which activity caused it.",
+        "decisions": "Reserve emerald for positive changes and keep axes, secondary totals and dividers neutral. Transaction metadata uses a monospace face for aligned values.",
+        "conclusion": "A working prototype would test whether someone can explain the difference between available and projected funds after checking a recent purchase.",
+        "mobile_mockup": "/images/finora-mobile.webp"
+      },
+      "project_year": 2026,
+      "project_type": "Self-initiated concept",
+      "cover_image": "/images/finora.webp",
+      "featured": true,
+      "status": "published",
+      "display_order": 1
+    },
+    {
+      "title": "EstateFlow",
+      "slug": "estateflow",
+      "short_description": "A more considered way to find a home.",
+      "category": "Real Estate / Web Development",
+      "technologies": ["Next.js", "TypeScript", "Figma"],
+      "color_palette": ["#DACFBD", "#756654", "#201B15"],
+      "typography": "Playfair Display / Inter",
+      "content": {
+        "overview": "A property discovery concept built around the rhythm of architectural photography and quick comparison.",
+        "challenge": "Image-led listings can bury floor area, location and availability, especially on small screens.",
+        "solution": "The listing rhythm pairs an uninterrupted photograph with a compact set of facts and persistent filters.",
+        "features": [
+          "Property filters",
+          "Listing galleries",
+          "Shortlist comparison"
+        ],
+        "tags": ["Web Development", "UI/UX Design"],
+        "strategy": "Start with photography, then place neighborhood, area and listing status in a fixed order. People can skim across listings without relearning each card.",
+        "decisions": "Warm stone colors echo the architecture. The main filter stays legible above the photography, and longer addresses wrap without concealing the price.",
+        "conclusion": "A discovery prototype would test whether people can shortlist and compare properties using the same criteria on a phone and laptop.",
+        "mobile_mockup": "/images/estateflow-mobile.webp"
+      },
+      "project_year": 2026,
+      "project_type": "Self-initiated concept",
+      "cover_image": "/images/estateflow.webp",
+      "featured": true,
+      "status": "published",
+      "display_order": 2
+    },
+    {
+      "title": "Maison",
+      "slug": "maison",
+      "short_description": "An editorial approach to online retail.",
+      "category": "E-commerce / Branding",
+      "technologies": ["Next.js", "Tailwind CSS", "Figma"],
+      "color_palette": ["#E8DECC", "#AAA08F", "#201D19"],
+      "typography": "Cormorant Garamond / Inter",
+      "content": {
+        "overview": "A fashion storefront concept where collection narratives meet clear product information.",
+        "challenge": "Campaign imagery can overwhelm product details such as fabric, fit and availability.",
+        "solution": "A restrained palette and predictable product hierarchy let campaign photography set the mood while buying decisions stay simple.",
+        "features": [
+          "Collection index",
+          "Product detail",
+          "Cart and checkout concept"
+        ],
+        "tags": ["E-commerce", "Branding"],
+        "strategy": "Separate collection storytelling from the paths that answer size, fit and availability. The opening campaign image acts as an entry point into a concise product grid.",
+        "decisions": "Use the display serif for collection names and a neutral sans-serif for navigation, inventory and sizing. Photography uses a shared cream and charcoal palette.",
+        "conclusion": "An interactive prototype would test the path from editorial collection to product detail and confirm that size information is easy to find.",
+        "mobile_mockup": "/images/maison-mobile.webp"
+      },
+      "project_year": 2026,
+      "project_type": "Self-initiated concept",
+      "cover_image": "/images/maison.webp",
+      "featured": true,
+      "status": "published",
+      "display_order": 3
+    },
+    {
+      "title": "Neural AI",
+      "slug": "neural-ai",
+      "short_description": "A calmer workspace for intelligent tools.",
+      "category": "SaaS / Artificial Intelligence",
+      "technologies": ["Next.js", "Supabase", "OpenAI"],
+      "color_palette": ["#100B21", "#6740E5", "#C4B5FD"],
+      "typography": "Space Grotesk / Inter",
+      "content": {
+        "overview": "A productivity workspace concept for prompts, source material and generated drafts.",
+        "challenge": "A blank chat input leaves users guessing what context the system has and what to ask next.",
+        "solution": "The workspace gives context its own panel, surfaces example workflows and keeps source references attached to drafts.",
+        "features": ["Prompt history", "Source library", "Draft review"],
+        "tags": ["SaaS", "Artificial Intelligence", "UI/UX Design"],
+        "strategy": "Make source context visible while drafts are in progress. The interface gives each saved task, generated output and source reference a stable place.",
+        "decisions": "The violet orb introduces the workspace. Inside the productivity interface, violet highlights the current action or selection, with quieter surfaces around long-form content.",
+        "conclusion": "A functional prototype would compare unassisted and guided prompts and check how readily users can trace a draft to its sources.",
+        "mobile_mockup": "/images/neural-ai-mobile.webp"
+      },
+      "project_year": 2026,
+      "project_type": "Self-initiated concept",
+      "cover_image": "/images/neural-ai.webp",
+      "featured": true,
+      "status": "published",
+      "display_order": 4
+    },
+    {
+      "title": "Élan",
+      "slug": "elan",
+      "short_description": "A dining room translated for the web.",
+      "category": "Hospitality / Web Design",
+      "technologies": ["Next.js", "GSAP", "Figma"],
+      "color_palette": ["#13110E", "#9F7943", "#F5E5C1"],
+      "typography": "Baskervville / Inter",
+      "content": {
+        "overview": "An independent restaurant website concept with an evening-inspired visual identity.",
+        "challenge": "Restaurant websites need to show menus and reservations quickly while communicating the atmosphere of a visit.",
+        "solution": "Editorial food photography introduces the restaurant, with menu and reservations accessible from the first screen.",
+        "features": [
+          "Menu sections",
+          "Dining information",
+          "Reservation handoff"
+        ],
+        "tags": ["Web Development", "Branding"],
+        "strategy": "Introduce the dining experience with one strong image and give the menu its own direct entry point. Keep opening times and practical information within reach.",
+        "decisions": "Amber lighting and a serif display face set the atmosphere. High-contrast body copy keeps menu items and prices legible over a dark surface.",
+        "conclusion": "A reservation-hand-off prototype would test whether visitors can locate a menu item, check opening times and start a booking without extra steps.",
+        "mobile_mockup": "/images/elan-mobile.webp"
+      },
+      "project_year": 2026,
+      "project_type": "Self-initiated concept",
+      "cover_image": "/images/elan.webp",
+      "featured": false,
+      "status": "published",
+      "display_order": 5
+    },
+    {
+      "title": "FitCore",
+      "slug": "fitcore",
+      "short_description": "A sharper start to building strength.",
+      "category": "Fitness / Web Development",
+      "technologies": ["Next.js", "Tailwind CSS", "Figma"],
+      "color_palette": ["#141714", "#BEF447", "#EBEEE4"],
+      "typography": "Space Grotesk / Inter",
+      "content": {
+        "overview": "A training website concept that makes program selection and coaching options easier to understand.",
+        "challenge": "Programs can sound interchangeable when details like experience level, equipment and weekly commitment sit below the fold.",
+        "solution": "A high-contrast system brings those comparisons to the program index while photography gives each training discipline its own identity.",
+        "features": [
+          "Program comparison",
+          "Coaching overview",
+          "Enrollment inquiry"
+        ],
+        "tags": ["Web Development", "UI/UX Design"],
+        "strategy": "Lead with the training goal. Separate the program’s weekly commitment, experience level and equipment requirements so the options can be compared quickly.",
+        "decisions": "Lime accents mark primary actions and graphics. The main headline stays short, while program detail uses a quieter, readable text hierarchy.",
+        "conclusion": "An interactive prototype would test whether newcomers can choose the right training level and understand what signing up commits them to.",
+        "mobile_mockup": "/images/fitcore-mobile.webp"
+      },
+      "project_year": 2026,
+      "project_type": "Self-initiated concept",
+      "cover_image": "/images/fitcore.webp",
+      "featured": false,
+      "status": "published",
+      "display_order": 6
+    }
+  ],
+  "services": [
+    {
+      "title": "Web Development",
+      "slug": "web-development",
+      "short_description": "Fast, accessible websites and custom applications with a clean foundation.",
+      "content": {
+        "benefit": "Fast, accessible websites and custom applications with a clean foundation.",
+        "overview": "Web Development engagements begin by clarifying what someone needs to accomplish and what your team needs to maintain. We use a focused prototype or technical proof to resolve uncertainty before building the full scope."
+      },
+      "icon": "code",
+      "deliverables": [
+        "Responsive websites",
+        "Landing pages",
+        "Custom web applications",
+        "Content management",
+        "API integrations",
+        "Performance optimization",
+        "Deployment"
+      ],
+      "technologies": ["Next.js", "TypeScript", "Tailwind CSS"],
+      "faqs": [
+        {
+          "heading": "What do we need to get started?",
+          "text": "A short brief, an example workflow and any existing materials are enough to start a conversation about web development. Discovery identifies technical dependencies and milestones."
+        }
+      ],
+      "display_order": 1,
+      "status": "published"
+    },
+    {
+      "title": "UI/UX Design",
+      "slug": "ui-ux-design",
+      "short_description": "Clear interfaces and design systems that make complex products feel intuitive.",
+      "content": {
+        "benefit": "Clear interfaces and design systems that make complex products feel intuitive.",
+        "overview": "UI/UX Design engagements begin by clarifying what someone needs to accomplish and what your team needs to maintain. We use a focused prototype or technical proof to resolve uncertainty before building the full scope."
+      },
+      "icon": "design",
+      "deliverables": [
+        "User research",
+        "Wireframes",
+        "Interactive prototypes",
+        "Design systems",
+        "Responsive interfaces",
+        "Accessibility reviews",
+        "Website redesign"
+      ],
+      "technologies": ["Figma", "FigJam", "Storybook"],
+      "faqs": [
+        {
+          "heading": "What do we need to get started?",
+          "text": "A short brief, an example workflow and any existing materials are enough to start a conversation about ui/ux design. Discovery identifies technical dependencies and milestones."
+        }
+      ],
+      "display_order": 2,
+      "status": "published"
+    },
+    {
+      "title": "SaaS Development",
+      "slug": "saas-development",
+      "short_description": "A focused path from product idea to an operational full-stack MVP.",
+      "content": {
+        "benefit": "A focused path from product idea to an operational full-stack MVP.",
+        "overview": "SaaS Development engagements begin by clarifying what someone needs to accomplish and what your team needs to maintain. We use a focused prototype or technical proof to resolve uncertainty before building the full scope."
+      },
+      "icon": "layers",
+      "deliverables": [
+        "Full-stack MVPs",
+        "Authentication",
+        "Databases",
+        "Dashboards",
+        "User management",
+        "APIs",
+        "Optional subscription integration"
+      ],
+      "technologies": ["Next.js", "Supabase", "PostgreSQL"],
+      "faqs": [
+        {
+          "heading": "What do we need to get started?",
+          "text": "A short brief, an example workflow and any existing materials are enough to start a conversation about saas development. Discovery identifies technical dependencies and milestones."
+        }
+      ],
+      "display_order": 3,
+      "status": "published"
+    },
+    {
+      "title": "AI Integration",
+      "slug": "ai-integration",
+      "short_description": "Intelligent features designed around real workflows and measurable outcomes.",
+      "content": {
+        "benefit": "Intelligent features designed around real workflows and measurable outcomes.",
+        "overview": "AI Integration engagements begin by clarifying what someone needs to accomplish and what your team needs to maintain. We use a focused prototype or technical proof to resolve uncertainty before building the full scope."
+      },
+      "icon": "spark",
+      "deliverables": [
+        "Chatbots",
+        "Content workflows",
+        "Document processing",
+        "Intelligent search",
+        "Assistants",
+        "Custom API integration"
+      ],
+      "technologies": ["OpenAI", "TypeScript", "PostgreSQL"],
+      "faqs": [
+        {
+          "heading": "What do we need to get started?",
+          "text": "A short brief, an example workflow and any existing materials are enough to start a conversation about ai integration. Discovery identifies technical dependencies and milestones."
+        }
+      ],
+      "display_order": 4,
+      "status": "published"
+    },
+    {
+      "title": "Business Automation",
+      "slug": "business-automation",
+      "short_description": "Connect the tools you already use and reduce repetitive work.",
+      "content": {
+        "benefit": "Connect the tools you already use and reduce repetitive work.",
+        "overview": "Business Automation engagements begin by clarifying what someone needs to accomplish and what your team needs to maintain. We use a focused prototype or technical proof to resolve uncertainty before building the full scope."
+      },
+      "icon": "workflow",
+      "deliverables": [
+        "n8n workflows",
+        "Lead management",
+        "Email automation",
+        "CRM integration",
+        "Document workflows",
+        "Third-party APIs"
+      ],
+      "technologies": ["n8n", "Node.js", "Webhooks"],
+      "faqs": [
+        {
+          "heading": "What do we need to get started?",
+          "text": "A short brief, an example workflow and any existing materials are enough to start a conversation about business automation. Discovery identifies technical dependencies and milestones."
+        }
+      ],
+      "display_order": 5,
+      "status": "published"
+    },
+    {
+      "title": "E-commerce Development",
+      "slug": "e-commerce-development",
+      "short_description": "Distinctive storefronts with clear product discovery and buying journeys.",
+      "content": {
+        "benefit": "Distinctive storefronts with clear product discovery and buying journeys.",
+        "overview": "E-commerce Development engagements begin by clarifying what someone needs to accomplish and what your team needs to maintain. We use a focused prototype or technical proof to resolve uncertainty before building the full scope."
+      },
+      "icon": "shop",
+      "deliverables": [
+        "Online stores",
+        "Product catalogs",
+        "Shopping carts",
+        "Checkout integration",
+        "Inventory management",
+        "Product dashboards"
+      ],
+      "technologies": ["Next.js", "Shopify", "Tailwind CSS"],
+      "faqs": [
+        {
+          "heading": "What do we need to get started?",
+          "text": "A short brief, an example workflow and any existing materials are enough to start a conversation about e-commerce development. Discovery identifies technical dependencies and milestones."
+        }
+      ],
+      "display_order": 6,
+      "status": "published"
+    }
+  ],
+  "blog_posts": [
+    {
+      "title": "Why Great Design Matters for Digital Products",
+      "slug": "why-great-design-matters-for-digital-products",
+      "excerpt": "The strongest interfaces make the next action obvious and leave users confident about what just happened.",
+      "category": "Design",
+      "content": [
+        {
+          "heading": "Start with a decision",
+          "text": "List the most important decision on each screen. A dashboard might answer whether sales need attention today. Put its evidence next to the action it supports, then move historical context to a secondary area."
+        },
+        {
+          "heading": "Prototype the complicated moment",
+          "text": "Test a real failure path with a clickable prototype. For payment errors, show what was preserved and how the user can retry. Bring people in with a short scenario and watch their first choice before asking for feedback."
+        },
+        {
+          "heading": "Measure comprehension",
+          "text": "Pick a task and record time to first correct action, completion and confidence. Compare with a baseline on the same task. A better visual hierarchy should show up as fewer ambiguous choices."
+        }
+      ],
+      "cover_image": "/images/insight-1.webp",
+      "reading_time": 1,
+      "featured": true,
+      "status": "published",
+      "published_at": "2026-10-21T12:00:00Z"
+    },
+    {
+      "title": "How AI Is Transforming Web Development",
+      "slug": "how-ai-is-transforming-web-development",
+      "excerpt": "AI becomes a product feature when it has a clear task, trustworthy context and a way to handle uncertainty.",
+      "category": "Technology",
+      "content": [
+        {
+          "heading": "Bound the task",
+          "text": "Try extracting invoice fields before building an open-ended operations assistant. Write a schema for the output and define when a field should be left blank. Validate every response against that schema."
+        },
+        {
+          "heading": "Design for correction",
+          "text": "Show which document or excerpt informed a result. Give a reviewer the ability to correct values before downstream writes and log what changed, with sensitive data excluded from routine logs."
+        },
+        {
+          "heading": "Evaluate before expanding",
+          "text": "Collect representative examples, including confusing and incomplete inputs. Track accuracy, latency and correction effort. Review the same examples when prompts, models or retrieval settings change."
+        }
+      ],
+      "cover_image": "/images/insight-2.webp",
+      "reading_time": 1,
+      "featured": true,
+      "status": "published",
+      "published_at": "2026-10-18T12:00:00Z"
+    },
+    {
+      "title": "Building a Successful SaaS MVP",
+      "slug": "building-a-successful-saas-mvp",
+      "excerpt": "A useful MVP delivers one complete workflow and creates a way to learn from its use.",
+      "category": "Development",
+      "content": [
+        {
+          "heading": "Define a complete job",
+          "text": "Write down the trigger, action and outcome for one recurring job. A scheduling tool should allow someone to offer dates, confirm a booking and see it reflected on the calendar."
+        },
+        {
+          "heading": "Build the boring parts early",
+          "text": "Add authorization, repeat-safe writes and recovery states to the first vertical slice. Test by retrying a request and signing in with a second account. The core data model should survive both cases."
+        },
+        {
+          "heading": "Make feedback specific",
+          "text": "Record where users stop and ask about their last action. A brief conversation about a concrete failure usually gives more direction than a generic survey about features."
+        }
+      ],
+      "cover_image": "/images/insight-3.webp",
+      "reading_time": 1,
+      "featured": true,
+      "status": "published",
+      "published_at": "2026-10-15T12:00:00Z"
+    },
+    {
+      "title": "The Importance of Website Performance",
+      "slug": "the-importance-of-website-performance",
+      "excerpt": "Speed changes how soon visitors can read, decide and act. Measure those moments directly.",
+      "category": "Development",
+      "content": [
+        {
+          "heading": "Start with the largest element",
+          "text": "Find the LCP element on a cold mobile visit. If it is an image, constrain srcset sizes to the rendered width and deliver an optimized format. Preload only when that element is known."
+        },
+        {
+          "heading": "Check interaction costs",
+          "text": "Trace a representative interaction such as opening a filter menu. Split long tasks and defer features that the visitor cannot use yet. Recheck using a slower CPU profile."
+        },
+        {
+          "heading": "Compare production sessions",
+          "text": "Track field metrics separately from lab runs. Use the same route and device conditions for lab comparisons and watch for regressions after new embeds or fonts are introduced."
+        }
+      ],
+      "cover_image": "/images/insight-4.webp",
+      "reading_time": 1,
+      "featured": false,
+      "status": "published",
+      "published_at": "2026-10-12T12:00:00Z"
+    },
+    {
+      "title": "How Business Automation Saves Time",
+      "slug": "how-business-automation-saves-time",
+      "excerpt": "A reliable workflow handles retries, exceptions and handoffs as carefully as its happy path.",
+      "category": "Operations",
+      "content": [
+        {
+          "heading": "Map the handoff",
+          "text": "Identify who sends the input, what format it arrives in and who owns the output. Make unclear or incomplete records visible in a review queue."
+        },
+        {
+          "heading": "Make retries repeat-safe",
+          "text": "Give each incoming item a durable identifier and store the result of processing it. If the workflow receives the same item again, check that record before creating another task or sending a message."
+        },
+        {
+          "heading": "Plan for the next maintainer",
+          "text": "Document the happy path, error path and manual fallback. Give the owner a link to the relevant run and test changes using synthetic records before they touch operational data."
+        }
+      ],
+      "cover_image": "/images/insight-5.webp",
+      "reading_time": 1,
+      "featured": false,
+      "status": "published",
+      "published_at": "2026-10-09T12:00:00Z"
+    },
+    {
+      "title": "Designing Better Digital Experiences",
+      "slug": "designing-better-digital-experiences",
+      "excerpt": "Small choices about hierarchy, feedback and accessibility accumulate into a product people can understand.",
+      "category": "Design",
+      "content": [
+        {
+          "heading": "Follow the reading order",
+          "text": "Decide how information should read without visual positioning. Check the page at a narrow width and use headings to help visitors find the next section."
+        },
+        {
+          "heading": "Make states recognizable",
+          "text": "Design loading, empty, error and success alongside the default view. Explain why a list is empty and offer the most relevant action whenever one exists."
+        },
+        {
+          "heading": "Test without a pointer",
+          "text": "Work through an important task using the keyboard. Check the focus ring, the order of controls and what happens after opening and closing a dialog. Repeat with reduced motion enabled."
+        }
+      ],
+      "cover_image": "/images/insight-6.webp",
+      "reading_time": 1,
+      "featured": false,
+      "status": "published",
+      "published_at": "2026-10-06T12:00:00Z"
+    }
+  ],
+  "settings": {
+    "name": "Nova Studio",
+    "description": "Independent design and development studio working at the intersection of creativity and technology.",
+    "email": "",
+    "socials": [],
+    "available": true,
+    "seoTitle": "Nova Studio — Independent Digital Studio",
+    "seoDescription": "Digital experiences built for what’s next. Explore independent design, development and technology concepts by Nova Studio.",
+    "sharingImage": "/images/orbit.webp",
+    "footer": "An independent, self-initiated portfolio demonstration.",
+    "featuredProjects": [],
+    "featuredPosts": []
+  }
+}
